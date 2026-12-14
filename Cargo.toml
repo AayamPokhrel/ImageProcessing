@@ -1,0 +1,11 @@
+[package]
+name = "image_processing"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+image = "0.25.10"
+imageproc = "0.27.0"
+ndarray = "0.17.2"
+plotters = "0.3.7"
+rustfft = "6.4.1"
